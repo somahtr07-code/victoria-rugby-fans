@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-In 2025, my university rugby club in Melbourne was unable to field a Colts (under-21) team, and in 2026 only four teams entered the Victorian Colts competition, most clubs in New South Wales and Queensland field two Colts teams. These experiences convinced me that rugby in Victoria needs a broader fan base. A larger following is, I believe, the first step towards growth, because more supporters can translate into more registered players, greater investment in the competition and better facilities.
+In 2025, my university rugby club in Melbourne was unable to field a Colts (under-21) team, and in 2026 only four teams entered the Victorian Colts competition, whereas most clubs in New South Wales and Queensland field two Colts teams. These experiences convinced me that rugby in Victoria needs a broader fan base. A larger following is, I believe, the first step towards growth, because more supporters can translate into more registered players, greater investment in the competition and better facilities.
 
 The Men's Rugby World Cup 2027 offers the strongest opportunity in years to build that following. Melbourne will host eight matches at Docklands Stadium (Marvel Stadium) in October 2027. However, promotion is only effective when organisers know where potential spectators live.
 
