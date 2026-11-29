@@ -6,9 +6,8 @@ In 2025, my university rugby club in Melbourne was unable to field a Colts (unde
 
 The Men's Rugby World Cup 2027 offers the strongest opportunity in years to build that following. Melbourne will host eight matches at Docklands Stadium (Marvel Stadium) in October 2027. However, promotion is only effective when organisers know where potential spectators live.
 
-**Aim.** This project identifies where potential demand for Rugby World Cup 2027 tickets is concentrated across Melbourne and Geelong, so that promotional activity can be targeted accordingly.
-
-Because the Census does not record who follows rugby, the analysis uses country of birth as a proxy for interest. It assumes that residents born in a competing nation are more likely to want to watch that nation's team, and it therefore counts residents born in the 23 participating countries other than Australia. Australia is excluded because country of birth cannot distinguish Australian-born rugby followers from the rest of the population.
+This project identifies where potential demand for Rugby World Cup 2027 tickets is concentrated across Melbourne and Geelong, so that promotional activity can be targeted accordingly.
+Since the Census does not record who follows rugby, the analysis uses country of birth as a proxy for interest. It assumes that residents born in a competing nation are more likely to want to watch that nation's team, and it therefore counts residents born in the 23 participating countries other than Australia. Australia is excluded because country of birth cannot distinguish Australian-born rugby followers from the rest of the population.
 
 <br>
 
@@ -25,7 +24,7 @@ All population figures are drawn from the Australian Bureau of Statistics (ABS) 
 
 ### 2.2 Geographical Scope and Data Processing
 
-The analysis covers Greater Melbourne and Geelong, Victoria's two largest urban areas. Although Latrobe–Gippsland has a comparable population to Geelong, its residents are dispersed across several smaller towns rather than concentrated in a single city. Areas were selected using the first three digits of each SA2 code, which identify its SA4 region. the dataset retains SA2s within the nine Greater Melbourne SA4 regions (206–214) and the Geelong SA4 region (203).
+The analysis covers Greater Melbourne and Geelong, Victoria's two largest urban areas. Although Latrobe–Gippsland has a comparable population to Geelong, its residents are dispersed across several smaller towns rather than concentrated in a single city. Areas were selected using the first three digits of each SA2 code, which identify its SA4 region. The dataset retains SA2s within the nine Greater Melbourne SA4 regions (206–214) and the Geelong SA4 region (203).
 
 Because the TableBuilder extract contains area names but no SA2 codes, the two sources were merged on area name. A single name contained a trailing space, and once this was corrected, every area matched.
 
@@ -52,7 +51,7 @@ Across the 377 areas, 481,388 of 5,245,328 residents (9.2%) were born in one of 
 
 ### 3.2 Areas with the Highest Share
 
-Potential demand is concentrated in a clear band along the eastern side of Port Phillip Bay, extending from St Kilda through the bayside suburbs to the Mornington Peninsula; nine of the ten areas with the highest share lie within this band. St Kilda – Central records the highest proportion at 18.7%, approximately double the overall average.
+Potential demand is concentrated in a clear band along the eastern side of Port Phillip Bay, extending from St Kilda through the bayside suburbs to the Mornington Peninsula. Nine of the ten areas with the highest share lie within this band. St Kilda – Central records the highest proportion at 18.7%, approximately double the overall average.
 
 | Top 5 by share | Share | World Cup-born | Main country (% of World Cup-born) |
 |---|---|---|---|
@@ -109,7 +108,7 @@ None of Geelong's areas appears in either top-ten ranking, which indicates that 
 
 ## 4. Recommendations
 
-The following recommendations are proposals grounded in the findings rather than tested strategies. Tickets are already on sale, and demand varies considerably between fixtures: the most prominent matches are likely to sell out regardless, so promotion matters most for matches between less well-known teams, where seats are more likely to remain.
+The following recommendations are proposals grounded in the findings rather than tested strategies. Tickets are already on sale, and demand varies considerably between fixtures. The most prominent matches are likely to sell out regardless, so promotion matters most for matches between less well-known teams, where seats are more likely to remain.
 
 1. **Begin with the St Kilda–Brighton corridor.** These areas combine high shares, large numbers and the closest proximity to the stadium within the band. Promotion could be delivered through local rugby clubs, sports venues, community events and geographically targeted digital advertising.
 2. **Reduce the travel barrier on the Mornington Peninsula.** Mount Eliza and Mount Martha have large England-born populations but are some distance from the stadium. Match-day transport or combined ticket-and-travel packages could make attendance considerably easier.
@@ -151,7 +150,7 @@ The recommendations rest on assumptions that this project did not test, and the 
 
 Roughly one in eleven residents of Melbourne and Geelong was born in a Rugby World Cup 2027 country. Rather than clustering in a single suburb, this population is spread along the eastern side of Port Phillip Bay, where England-born residents predominate, while the New Zealand, South African, Italian and other communities each occupy distinct parts of the city.
 
-Promotion should begin in the St Kilda–Brighton corridor and then be tailored to the community behind each Melbourne match. This map shows who might buy a ticket, not who will; actual sales will inevitably be lower, and that gap is the central question for my next project, which will add further variables, accessibility measures and, ideally, real sales data to move from mapping potential demand towards predicting it.
+Promotion should begin in the St Kilda–Brighton corridor and then be tailored to the community behind each Melbourne match. This map shows who might buy a ticket, not who will. Actual sales will inevitably be lower, and that gap is the central question for my next project, which will add further variables, accessibility measures and, ideally, real sales data to move from mapping potential demand towards predicting it.
 
 <br>
 
