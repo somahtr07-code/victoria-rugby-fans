@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-In 2025, my university rugby club in Melbourne was unable to field a Colts (under-21) team, and in 2026 only four teams entered the Victorian Colts competition, most clubs in New South Wales and Queensland field two Colts teams. These experiences convinced me that rugby in Victoria needs a broader fan base. A larger following is, I believe, the first step towards growth: more supporters can translate into more registered players, greater investment in the competition and better facilities.
+In 2025, my university rugby club in Melbourne was unable to field a Colts (under-21) team, and in 2026 only four teams entered the Victorian Colts competition, most clubs in New South Wales and Queensland field two Colts teams. These experiences convinced me that rugby in Victoria needs a broader fan base. A larger following is, I believe, the first step towards growth, because more supporters can translate into more registered players, greater investment in the competition and better facilities.
 
 The Men's Rugby World Cup 2027 offers the strongest opportunity in years to build that following. Melbourne will host eight matches at Docklands Stadium (Marvel Stadium) in October 2027. However, promotion is only effective when organisers know where potential spectators live.
 
@@ -25,9 +25,9 @@ All population figures are drawn from the Australian Bureau of Statistics (ABS) 
 
 ### 2.2 Geographical Scope and Data Processing
 
-The analysis covers Greater Melbourne and Geelong, Victoria's two largest urban areas. Although Latrobe–Gippsland has a comparable population to Geelong, its residents are dispersed across several smaller towns rather than concentrated in a single city. Areas were selected using the first three digits of each SA2 code, which identify its SA4 region: the dataset retains SA2s within the nine Greater Melbourne SA4 regions (206–214) and the Geelong SA4 region (203).
+The analysis covers Greater Melbourne and Geelong, Victoria's two largest urban areas. Although Latrobe–Gippsland has a comparable population to Geelong, its residents are dispersed across several smaller towns rather than concentrated in a single city. Areas were selected using the first three digits of each SA2 code, which identify its SA4 region. the dataset retains SA2s within the nine Greater Melbourne SA4 regions (206–214) and the Geelong SA4 region (203).
 
-Because the TableBuilder extract contains area names but no SA2 codes, the two sources were merged on area name. A single name contained a trailing space; once this was corrected, every area matched.
+Because the TableBuilder extract contains area names but no SA2 codes, the two sources were merged on area name. A single name contained a trailing space, and once this was corrected, every area matched.
 
 To limit distortion from very small populations, areas with fewer than 1,000 residents, such as industrial zones, were excluded, since a handful of residents can produce an extreme share. The final dataset comprises 377 areas.
 
