@@ -2,11 +2,12 @@
 
 ## 1. Introduction
 
-In 2025, my university rugby club in Melbourne was unable to field a Colts (under-21) team, and in 2026 only four teams entered the Victorian Colts competition, whereas most clubs in New South Wales and Queensland field two Colts teams. These experiences convinced me that rugby in Victoria needs a broader fan base. A larger following is, I believe, the first step towards growth, because more supporters can translate into more registered players, greater investment in the competition and better facilities.
+In 2025, my university rugby club in Melbourne was unable to field a Colts (under-21) team, and in 2026 only four teams entered the Victorian Colts competition, whereas most clubs in New South Wales and Queensland field two Colts teams. These experiences convinced me that rugby in Victoria needs a broader fan base. Before such a fan base can be developed, it is necessary to establish where potential supporters live. This report addresses that narrower question as the first of three linked projects, and it does not claim that a larger following alone would cause the sport to grow.
 
 The Men's Rugby World Cup 2027 offers the strongest opportunity in years to build that following. Melbourne will host eight matches at Docklands Stadium (Marvel Stadium) in October 2027. However, promotion is only effective when organisers know where potential spectators live.
 
 This project identifies where potential demand for Rugby World Cup 2027 tickets is concentrated across Melbourne and Geelong, so that promotional activity can be targeted accordingly.
+
 Since the Census does not record who follows rugby, the analysis uses country of birth as a proxy for interest. It assumes that residents born in a competing nation are more likely to want to watch that nation's team, and it therefore counts residents born in the 23 participating countries other than Australia. Australia is excluded because country of birth cannot distinguish Australian-born rugby followers from the rest of the population.
 
 <br>
@@ -138,11 +139,11 @@ The following recommendations are proposals grounded in the findings rather than
 
 The recommendations rest on assumptions that this project did not test, and the limitations expose what the data cannot capture. Together, they define the next stage of the work.
 
-- **Additional variables.** Age, income and rugby participation would clarify which residents are most likely to purchase tickets.
-- **Accessibility.** Measuring travel time from each area to Docklands Stadium would test whether proximity increases attendance.
-- **A predictive model.** With additional variables, a regression model could estimate ticket demand for each area rather than simply locating potential fans, and could incorporate team popularity and remaining seat availability.
-- **Ticket sales data.** Sales by postcode, if made available, would confirm whether country of birth genuinely predicts purchasing behaviour.
-- **Northern Ireland.** Northern Ireland-born residents can be added through TableBuilder, in the same way as the other seven countries.
+- **From where fans live to what fills a stadium.** This project measures only where potential supporters live, which is a single factor. The next project is intended to examine what makes a match well attended, using crowd figures from past matches rather than residential data.
+- **Comparing past matches.** Attendance at previous Wallabies Tests and other international matches in Melbourne would be compared with matches in Sydney and Brisbane. Crowds would be measured as a proportion of stadium capacity, so that venues of different sizes can be compared fairly.
+- **Match-level factors.** Candidate factors include the opponent, the weather on the day, the day of the week and the kick-off time. Historical observations from the Bureau of Meteorology could supply the weather data.
+- **A regression model.** A regression model would estimate how strongly each factor is associated with attendance. Because the number of matches is limited, the model would include only a small number of factors, and its results would indicate relationships rather than causes.
+- **Northern Ireland.** Within the present analysis, Northern Ireland-born residents can be added through TableBuilder, in the same way as the other seven countries.
 
 <br>
 
@@ -150,7 +151,7 @@ The recommendations rest on assumptions that this project did not test, and the 
 
 Roughly one in eleven residents of Melbourne and Geelong was born in a Rugby World Cup 2027 country. Rather than clustering in a single suburb, this population is spread along the eastern side of Port Phillip Bay, where England-born residents predominate, while the New Zealand, South African, Italian and other communities each occupy distinct parts of the city.
 
-Promotion should begin in the St Kilda–Brighton corridor and then be tailored to the community behind each Melbourne match. This map shows who might buy a ticket, not who will. Actual sales will inevitably be lower, and that gap is the central question for my next project, which will add further variables, accessibility measures and, ideally, real sales data to move from mapping potential demand towards predicting it.
+Promotion should begin in the St Kilda–Brighton corridor and then be tailored to the community behind each Melbourne match. This map shows who might buy a ticket, not who will. Actual sales are likely to be lower, and the factors behind that gap form the central question of my next project. That project is intended to compare attendance at past matches in Melbourne, Sydney and Brisbane and to use regression to identify which factors, such as the opponent, the weather and the scheduling, are associated with larger crowds.
 
 <br>
 
